@@ -183,5 +183,32 @@
   <p>© 2026 Ponani Ngobeni</p>
 </footer>
 
+<!-- EmailJS Library -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+<script>
+  // Initialize EmailJS
+  (function () {
+    emailjs.init("p2ZFlyo2TF7hH_XuZ");
+  })();
+
+  // Handle form submission
+  document.getElementById("contact-form")
+    .addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      emailjs.sendForm("service_xf2m87v", "template_8bvhikd", this)
+        .then(function () {
+          document.getElementById("form-status").innerText =
+            "Message sent successfully!";
+        }, function (error) {
+          document.getElementById("form-status").innerText =
+            "Failed to send message.";
+          console.log("Error:", error);
+        });
+
+      this.reset();
+    });
+</script>
 </body>
 </html>
