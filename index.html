@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ponani Ngobeni Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+  <ul class="navbar">
+    <li><a href="#education">Education</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header>
+  <h1>Ponani Ngobeni</h1>
+  <p>Computer Science Student | Software Engineer in Training</p>
+</header>
+
+<!-- EDUCATION -->
+<section id="education">
+
+  <h2>Education</h2>
+
+  <h3>University of the Witwatersrand</h3>
+  <p>Bachelor of Science – Computer Science</p>
+  <p>Graduated: 2025</p>
+
+  <h4>Relevant Coursework</h4>
+  <ul>
+    <li>Algorithms and Data Structures</li>
+    <li>Operating Systems</li>
+    <li>Parallel Computing</li>
+    <li>Databases</li>
+    <li>Formal Languages and Automata</li>
+    <li>Discrete Mathematics</li>
+    <li>Probability and Statistics</li>
+  </ul>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+
+  <h2>Technical Skills</h2>
+
+  <h4>Programming Languages</h4>
+  <p>C++, Python, Java, C, JavaScript, SQL</p>
+
+  <h4>Core Computer Science</h4>
+  <p>Algorithms, Data Structures, Complexity Analysis, Operating Systems, Parallel Computing</p>
+
+  <h4>Software Engineering</h4>
+  <p>Web Development, REST APIs, Debugging, System Design Fundamentals</p>
+
+  <h4>Tools</h4>
+  <p>Git, Linux, Windows, VS Code</p>
+
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+
+  <h2>Projects</h2>
+
+  <p class="section-intro">
+    A collection of systems, algorithms, and software engineering projects demonstrating problem-solving,
+    systems thinking, and real-world application of computer science principles.
+  </p>
+
+  <!-- AI / ALGORITHMS -->
+  <h3 class="project-category">Algorithms & Artificial Intelligence</h3>
+
+  <div class="project">
+    <h3>Snake AI — A* Pathfinding Agent</h3>
+    <p>Autonomous agent that computes optimal paths in a dynamic 50x50 grid environment.</p>
+    <ul>
+      <li>Implemented A* search algorithm for real-time pathfinding</li>
+      <li>Designed heuristic function for efficient obstacle avoidance</li>
+      <li>Optimized open/closed list handling for performance</li>
+    </ul>
+    <p><b>Tech:</b> C++, Graph Theory, Heuristic Search</p>
+    <a href="https://github.com/Ponani24/SnakeAI_Astar">GitHub Repository</a>
+  </div>
+
+  <div class="project">
+    <h3>RoboCup Simulation — Multi-Agent System</h3>
+    <p>Developed autonomous agents operating in a dynamic soccer simulation environment.</p>
+    <ul>
+      <li>Implemented decision-making logic for real-time coordination</li>
+      <li>Designed behaviour-based agent interactions</li>
+      <li>Optimized movement and strategy selection</li>
+    </ul>
+    <p><b>Tech:</b> AI Agents, Simulation Systems, C++</p>
+    <a href="https://github.com/Ponani24/Robocup_final_year_project">GitHub Repository</a>
+  </div>
+
+  <!-- SYSTEMS -->
+  <h3 class="project-category">Systems Programming</h3>
+
+  <div class="project">
+    <h3>Operating Systems Shell</h3>
+    <p>Unix-style command-line shell built from scratch in C.</p>
+    <ul>
+      <li>Implemented process creation and execution handling</li>
+      <li>Built command parsing and I/O redirection system</li>
+      <li>Designed modular architecture for extensibility</li>
+    </ul>
+    <p><b>Tech:</b> C, Linux, System Calls</p>
+    <a href="https://github.com/Ponani24/Shell-project">GitHub Repository</a>
+  </div>
+
+  <!-- SOFTWARE ENGINEERING -->
+  <h3 class="project-category">Software Engineering</h3>
+
+  <div class="project">
+    <h3>University Research Collaboration Platform</h3>
+    <p>Platform enabling academic collaboration across research groups.</p>
+    <ul>
+      <li>Designed system for managing research projects and resources</li>
+      <li>Implemented scalable backend logic</li>
+      <li>Focused on structured collaboration workflows</li>
+    </ul>
+    <p><b>Tech:</b> Full-Stack Concepts, System Design</p>
+    <a href="https://github.com/p4ntomath/SD_Project">GitHub Repository</a>
+  </div>
+
+  <div class="project">
+    <h3>Anonymous Global Pen Pal Web App</h3>
+    <p>Web application enabling anonymous global user matching and communication.</p>
+    <ul>
+      <li>Implemented random user pairing system</li>
+      <li>Designed anonymity-focused interaction flow</li>
+      <li>Built for scalable communication architecture</li>
+    </ul>
+    <p><b>Tech:</b> JavaScript, Web Development</p>
+    <a href="https://github.com/usmiso/GlobeTalk">GitHub Repository</a>
+  </div>
+
+</section>
+
+<!-- CONTACT (UNCHANGED) -->
+<section id="contact">
+
+  <h2>Contact</h2>
+
+  <form id="contact-form">
+    <input type="text" name="user_name" placeholder="Your Name" required>
+    <input type="email" name="user_email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+
+  <p id="form-status"></p>
+
+  <p>Email: ponngobeni24@gmail.com</p>
+
+  <p>
+    GitHub:
+    <a href="https://github.com/Ponani24">github.com/Ponani24</a> |
+    <a href="https://github.com/Ponani2">github.com/Ponani2</a>
+  </p>
+
+  <p>
+    LinkedIn:
+    <a href="https://linkedin.com/in/ponani-ngobeni-491565374/">
+      linkedin.com/in/ponani-ngobeni
+    </a>
+  </p>
+
+</section>
+
+<footer>
+  <p>© 2026 Ponani Ngobeni</p>
+</footer>
+
+</body>
+</html>
